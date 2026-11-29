@@ -4,24 +4,17 @@ const nav = document.querySelector('#nav');
 const menu = document.querySelector('#menu');
 const mobile = window.matchMedia('(max-width:820px)');
 const motion = window.matchMedia('(prefers-reduced-motion:no-preference)');
-let menuAnimation;
-
 function setMenu(open, animate = false) {
-  menuAnimation?.kill();
-  nav.style.removeProperty('opacity');
+  nav.classList.toggle('from-pointer', open && animate);
   nav.classList.toggle('open', open);
   menu.setAttribute('aria-expanded', String(open));
   menu.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
-  if (open && animate && motion.matches && window.gsap) {
-    menuAnimation = gsap.from(nav, {opacity: .65, duration: .16, clearProps: 'opacity'});
-  }
 }
 
 document.documentElement.classList.add('js');
 menu.hidden = false;
 menu.addEventListener('click', event => setMenu(!nav.classList.contains('open'), event.detail > 0));
 mobile.addEventListener('change', () => setMenu(false));
-motion.addEventListener('change', () => menuAnimation?.progress(1));
 document.addEventListener('click', event => {
   if (nav.classList.contains('open') && !event.target.closest('header')) setMenu(false);
 });
@@ -70,6 +63,7 @@ if (viewer && typeof viewer.showModal === 'function') {
       image.alt = link.querySelector('img').alt;
       title.textContent = link.dataset.preview;
       viewer.setAttribute('aria-labelledby', 'viewer-title');
+      viewer.classList.toggle('from-pointer', event.detail > 0);
       viewer.showModal();
       close.focus();
     });
@@ -78,34 +72,43 @@ if (viewer && typeof viewer.showModal === 'function') {
   viewer.addEventListener('close', () => opener?.focus());
 }
 
-if (window.gsap) {
-  const media = gsap.matchMedia();
-  media.add('(prefers-reduced-motion: no-preference)', () => {
-    const stage = document.querySelector('.play-stage');
-    if (stage) {
-      const entrance = gsap.timeline({defaults: {ease: 'power2.out', clearProps: 'transform,opacity'}});
-      entrance.from('.play-phone', {y: 14, opacity: .7, duration: .44})
-        .from('.chip', {y: 7, opacity: .5, duration: .23, stagger: .07}, .18);
-    }
-    const devices = document.querySelector('.devices');
-    if (devices) gsap.from(devices, {y: 9, opacity: .7, duration: .36, clearProps: 'transform,opacity'});
-    if (!('IntersectionObserver' in window)) return;
-    const animations = new Set();
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        observer.unobserve(entry.target);
-        const animation = gsap.from(entry.target.children, {
-          opacity: .75, y: 6, duration: .25, stagger: .04, clearProps: 'transform,opacity',
-          onComplete() { animations.delete(this); }
-        });
-        animations.add(animation);
-      }
-    }, {threshold: .1});
-    document.querySelectorAll('.gallery,.cards,.features').forEach(group => observer.observe(group));
-    return () => {
-      observer.disconnect();
-      animations.forEach(animation => animation.revert());
-    };
+const platformChoices = document.querySelector('.platform-choices');
+if (platformChoices) {
+  const buttons = Array.from(platformChoices.querySelectorAll('button'));
+  const panels = buttons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+  function selectPlatform(index) {
+    buttons.forEach((button, i) => {
+      button.setAttribute('aria-pressed', String(i === index));
+      panels[i].hidden = i !== index;
+    });
+  }
+  function followFragment() {
+    const id = location.hash.slice(1);
+    const target = document.getElementById(id);
+    const index = panels.findIndex(panel => panel.contains(target));
+    if (index >= 0) selectPlatform(index);
+    else if (!id) selectPlatform(0);
+  }
+  buttons.forEach((button, index) => {
+    button.addEventListener('click', () => {
+      selectPlatform(index);
+      history.replaceState(history.state, '', '#' + panels[index].id);
+    });
   });
+  selectPlatform(0);
+  followFragment();
+  platformChoices.hidden = false;
+  window.addEventListener('hashchange', followFragment);
+}
+
+const stage = document.querySelector('.play-stage');
+if (stage && motion.matches && window.gsap) {
+  const entrance = gsap.timeline({
+    defaults: {ease: 'power2.out', clearProps: 'transform,opacity'}
+  });
+  entrance.from(stage.querySelector('.play-phone'), {y: 12, opacity: .75, duration: .32})
+    .from(stage.querySelectorAll('.chip'), {y: 5, opacity: .65, duration: .18, stagger: .08}, .25);
+  const finish = () => entrance.progress(1);
+  motion.addEventListener('change', finish, {once: true});
+  entrance.eventCallback('onComplete', () => motion.removeEventListener('change', finish));
 }

@@ -107,14 +107,26 @@ aside h2 {margin-top:15px}
 .narrow h1,.narrow h2 {margin-bottom:22px}
 .narrow h2 {margin-top:38px}
 details {border:1px solid var(--line);background:white;padding:15px 19px;border-radius:12px;margin:10px 0}
-summary {cursor:pointer;font-weight:700}
+summary {cursor:pointer;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
+summary::-webkit-details-marker {display:none}
+summary::after {content:"";width:8px;height:8px;flex:none;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+details[open]>summary::after {transform:rotate(225deg)}
+.platforms {align-self:start}
+.platform-choices:not([hidden]) {display:inline-flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;border:1px solid var(--line);border-radius:12px;padding:3px}
+.platform-choices button {border:0;border-radius:8px;background:transparent;color:var(--ink);min-height:44px;padding:8px 14px;font-weight:700}
+.platform-choices button[aria-pressed="true"] {background:var(--forest);color:white}
 details p {margin:11px 0 0;overflow-wrap:anywhere}
 footer {border-top:1px solid var(--line);background:white}
 footer .bar {flex-wrap:wrap;padding-block:18px}
 @media (hover:hover) and (pointer:fine) { .btn.primary:hover {background:#d0ff50}.btn.secondary:hover {background:#184932}nav a:hover,.features a:hover {text-decoration:underline}.shot:hover {border-color:#719652} }
 @media (prefers-reduced-motion:no-preference) {
   .btn,.shot-frame img {transition:transform .16s cubic-bezier(.23,1,.32,1)}
-  .btn:active {transform:scale(.98)}
+  .btn:active:not(:focus-visible) {transform:scale(.98)}
+  .devices {animation:devices-in .32s cubic-bezier(.23,1,.32,1)}
+  dialog[open].from-pointer {animation:dialog-in .16s cubic-bezier(.23,1,.32,1)}
+  summary:not(:focus-visible)::after {transition:transform .16s cubic-bezier(.23,1,.32,1)}
+  .platform-choices button:not(:focus-visible) {transition:background-color .14s ease-out,color .14s ease-out}
+  @media (max-width:820px) {.js nav.open.from-pointer {animation:menu-in .16s cubic-bezier(.23,1,.32,1)}}
   @media (hover:hover) and (pointer:fine) {.shot:hover img {transform:translateY(-4px)}}
 }
 @media (max-width:820px) {
@@ -134,3 +146,7 @@ footer .bar {flex-wrap:wrap;padding-block:18px}
   .callout {align-items:flex-start;flex-direction:column}.actions .btn {font-size:.93rem}
   .cards article {padding:18px}.section {padding-block:36px}
 }
+
+@keyframes devices-in {from {opacity:.72;transform:translateY(8px)} to {opacity:1;transform:none}}
+@keyframes menu-in {from {opacity:.7;transform:translateY(-4px)} to {opacity:1;transform:none}}
+@keyframes dialog-in {from {opacity:.72;transform:scale(.98)} to {opacity:1;transform:none}}
