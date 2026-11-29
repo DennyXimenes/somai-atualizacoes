@@ -19,5 +19,5 @@ Quando a ficha pública estiver disponível, coloque a URL oficial em `googlePla
 - As sete páginas HTML contêm o conteúdo e os links de download.
 - `assets/site.css` define a identidade visual e as regras responsivas.
 - `assets/site.js` controla a galeria, o menu e as animações com GSAP 3.13.0.
-- As capturas distribuídas nesta pasta são as imagens da versão 1.9.7 já publicadas em `docs/capturas` do repositório. O download aponta para a release 2.0.9. Ao trocar a release, atualize os links e rótulos de versão das páginas.
+- As capturas distribuídas nesta pasta são as imagens da versão 1.9.7 já publicadas em `docs/capturas` do repositório. O download aponta para a release 2.0.10. Ao trocar a release, atualize os links e rótulos de versão das páginas.
 - GSAP é distribuído com seu aviso de licença no cabeçalho de `assets/gsap.min.js`. Origem: https://github.com/greensock/GSAP/tree/3.13.0

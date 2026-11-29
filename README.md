@@ -5,7 +5,7 @@
 
 **Um jeito mais simples de acompanhar os produtos, conferir preços e organizar as compras no Android.**
 
-[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.9](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.9/Somai-2.0.9.apk) · [Baixar para Windows](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.9/Somai-Desktop-Windows-x64.zip)
+[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.10](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Baixar para Windows](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.9/Somai-Desktop-Windows-x64.zip)
 
 **Android • Português do Brasil • Sem anúncios • Sem cadastro**
 
@@ -13,13 +13,19 @@
 
 ---
 
-## Versão atual — Somaí 2.0.9
+## Versão atual — Somaí 2.0.10
 
-**Versão:** 2.0.9  
-**Código:** 58  
+**Versão:** 2.0.10  
+**Código:** 60  
 **Distribuição:** APK oficial pelo GitHub
 
-[**Baixar Somaí 2.0.9**](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.9/Somai-2.0.9.apk) · [Ver release](https://github.com/SrDanvers/somai-atualizacoes/releases/tag/v2.0.9)
+[**Baixar Somaí 2.0.10**](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Ver release](https://github.com/SrDanvers/somai-atualizacoes/releases/tag/v2.0.10)
+
+### Novidades da 2.0.10
+
+- Confira diferenças entre carrinho e cupom fiscal, inclusive por produto quando a consulta fornece os itens.
+- Acompanhe o progresso e marque os produtos da lista em destaque.
+- Consulte o último backup no celular e conecte outro PC por QR Code.
 
 ### Novidades da 2.0.9
 
@@ -38,7 +44,7 @@
 >
 > **Ainda não existe uma página oficial de instalação na Play Store.** O link será publicado aqui somente quando a versão for disponibilizada na loja. O lançamento depende de testes, requisitos da plataforma e aprovação.
 
-Enquanto isso, a versão pública atual é o **Somaí 2.0.9**, disponível em [Releases](https://github.com/SrDanvers/somai-atualizacoes/releases/tag/v2.0.9).
+Enquanto isso, a versão pública atual é o **Somaí 2.0.10**, disponível em [Releases](https://github.com/SrDanvers/somai-atualizacoes/releases/tag/v2.0.10).
 
 ## Sobre o Somaí
 
