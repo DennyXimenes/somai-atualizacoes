@@ -5,7 +5,7 @@
 
 **Um jeito mais simples de acompanhar os produtos, conferir preços e organizar as compras no Android.**
 
-[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.10](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Baixar para Windows](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip)
+[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.10](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Baixar para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip)
 
 **Android • Português do Brasil • Sem anúncios • Sem cadastro**
 
@@ -19,7 +19,7 @@
 **Código:** 60  
 **Distribuição:** APK oficial pelo GitHub
 
-[**Baixar Somaí 2.0.10**](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Ver release](https://github.com/SrDanvers/somai-atualizacoes/releases/tag/v2.0.10)
+[**Baixar Somaí 2.0.10**](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Ver release](https://github.com/DennyXimenes/somai-atualizacoes/releases/tag/v2.0.10)
 
 ### Novidades da 2.0.10
 
@@ -34,7 +34,7 @@
 
 ### Somaí Desktop para Windows de 64 bits
 
-[Baixe o instalador para Windows](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
+[Baixe o instalador para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
 
 ---
 
@@ -44,7 +44,7 @@
 >
 > **Ainda não existe uma página oficial de instalação na Play Store.** O link será publicado aqui somente quando a versão for disponibilizada na loja. O lançamento depende de testes, requisitos da plataforma e aprovação.
 
-Enquanto isso, a versão pública atual é o **Somaí 2.0.10**, disponível em [Releases](https://github.com/SrDanvers/somai-atualizacoes/releases/tag/v2.0.10).
+Enquanto isso, a versão pública atual é o **Somaí 2.0.10**, disponível em [Releases](https://github.com/DennyXimenes/somai-atualizacoes/releases/tag/v2.0.10).
 
 ## Sobre o Somaí
 
@@ -81,7 +81,7 @@ As imagens desta seção vêm **do aplicativo Somaí em execução**, não de te
 
 ## Como instalar
 
-1. Abra a página de [versões publicadas (Releases)](https://github.com/SrDanvers/somai-atualizacoes/releases).
+1. Abra a página de [versões publicadas (Releases)](https://github.com/DennyXimenes/somai-atualizacoes/releases).
 2. Escolha a versão desejada e baixe o arquivo **.apk**.
 3. No Android, confirme a instalação pelo instalador do sistema, quando solicitado.
 4. Ao atualizar uma instalação existente, mantenha a mesma assinatura para preservar os dados do aplicativo.
@@ -94,7 +94,7 @@ Este repositório também contém a infraestrutura pública de distribuição:
 
 - `update.json` — manifesto consultado pelo aplicativo para verificar novas versões;
 - `.github/workflows/somai-atualizacoes.yml` — automação de publicação do manifesto;
-- [Releases](https://github.com/SrDanvers/somai-atualizacoes/releases) — arquivos APK publicados.
+- [Releases](https://github.com/DennyXimenes/somai-atualizacoes/releases) — arquivos APK publicados.
 
 O código-fonte completo e as **chaves de assinatura** são mantidos separadamente, em armazenamento privado. Nenhuma chave, senha ou arquivo de assinatura deve ser enviado a este repositório.
 

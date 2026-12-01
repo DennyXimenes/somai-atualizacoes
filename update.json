@@ -4,7 +4,7 @@
   "enabled": true,
   "latestVersionCode": 60,
   "latestVersionName": "2.0.10",
-  "apkUrl": "https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk",
+  "apkUrl": "https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk",
   "apkSha256": "915075ec209a693c5f3ce4cc1874651b626bc183b779dcb154cdefb538b1af23",
   "releaseNotes": "Confira o total do carrinho com o valor pago no cupom. Quando a consulta fiscal traz os itens, veja as diferenças por produto.; Em Minhas listas, acompanhe o progresso e marque produtos da lista em destaque.; No Somaí Desktop, conecte o PC pelo QR Code, sincronize e consulte o último backup.",
   "publishedAt": "2026-11-29T00:47:44Z"

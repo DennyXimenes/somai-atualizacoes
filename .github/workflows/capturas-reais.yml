@@ -30,7 +30,7 @@ jobs:
         run: |
           curl --fail --location --retry 3 --retry-delay 3 \
             --output somai-1.9.7.apk \
-            "https://github.com/SrDanvers/somai-atualizacoes/releases/download/v1.9.7/Somai-1.9.7.apk"
+            "https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v1.9.7/Somai-1.9.7.apk"
           echo "32bfb11b13d520cfdceb42f51e0dd09478125f6f1e542353ddb0b08ed880becb  somai-1.9.7.apk" | sha256sum -c -
 
       - name: Executar aplicativo e fotografar telas
