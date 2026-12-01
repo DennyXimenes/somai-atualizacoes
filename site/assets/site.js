@@ -2,7 +2,7 @@
 
 const nav = document.querySelector('#nav');
 const menu = document.querySelector('#menu');
-const mobile = window.matchMedia('(max-width:820px)');
+const mobile = window.matchMedia('(max-width:960px)');
 const motion = window.matchMedia('(prefers-reduced-motion:no-preference)');
 let menuAnimation;
 
@@ -21,6 +21,9 @@ document.documentElement.classList.add('js');
 menu.hidden = false;
 menu.addEventListener('click', event => setMenu(!nav.classList.contains('open'), event.detail > 0));
 mobile.addEventListener('change', () => setMenu(false));
+nav.addEventListener('click', event => {
+  if (mobile.matches && event.target.closest('a')) setMenu(false);
+});
 motion.addEventListener('change', () => menuAnimation?.progress(1));
 document.addEventListener('click', event => {
   if (nav.classList.contains('open') && !event.target.closest('header')) setMenu(false);
