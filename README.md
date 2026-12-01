@@ -5,7 +5,7 @@
 
 **Um jeito mais simples de acompanhar os produtos, conferir preços e organizar as compras no Android.**
 
-[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.10](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Baixar para Windows](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.9/Somai-Desktop-Windows-x64.zip)
+[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.10](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Baixar para Windows](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip)
 
 **Android • Português do Brasil • Sem anúncios • Sem cadastro**
 
@@ -34,7 +34,7 @@
 
 ### Somaí Desktop para Windows de 64 bits
 
-[Baixe o instalador para Windows](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.9/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
+[Baixe o instalador para Windows](https://github.com/SrDanvers/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
 
 ---
 
