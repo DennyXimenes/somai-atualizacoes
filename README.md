@@ -5,7 +5,7 @@
 
 **Um jeito mais simples de acompanhar os produtos, conferir preços e organizar as compras no Android.**
 
-[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.10](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Baixar para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip)
+[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.11](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.11/Somai-2.0.11.apk) · [Baixar para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip)
 
 **Android • Português do Brasil • Sem anúncios • Sem cadastro**
 
@@ -13,13 +13,19 @@
 
 ---
 
-## Versão atual — Somaí 2.0.10
+## Versão atual — Somaí 2.0.11
 
-**Versão:** 2.0.10  
-**Código:** 60  
+**Versão:** 2.0.11  
+**Código:** 68  
 **Distribuição:** APK oficial pelo GitHub
 
-[**Baixar Somaí 2.0.10**](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk) · [Ver release](https://github.com/DennyXimenes/somai-atualizacoes/releases/tag/v2.0.10)
+[**Baixar Somaí 2.0.11**](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.11/Somai-2.0.11.apk) · [Ver release](https://github.com/DennyXimenes/somai-atualizacoes/releases/tag/v2.0.11)
+
+### Novidades da 2.0.11
+
+- A câmera do cupom fiscal ganhou mais espaço e controles menores. A leitura automática continua disponível.
+- O QR Code ilustrativo do Somaí Desktop ficou mais nítido.
+- O app verifica a assinatura oficial ao abrir e antes de instalar atualizações.
 
 ### Novidades da 2.0.10
 
@@ -32,9 +38,9 @@
 - Os menus do carrinho, as confirmações e os avisos acompanham os temas claro e escuro. O limite da compra fica abaixo do total.
 - O Somaí Desktop guarda no computador as compras finalizadas, os cupons fiscais e as fotos de etiquetas recebidos do celular. O histórico permite abrir cada cópia e consultar seu conteúdo.
 
-### Somaí Desktop para Windows de 64 bits
+### Somaí Desktop 2.0.10 para Windows de 64 bits
 
-[Baixe o instalador para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
+[Baixe o instalador para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.11/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
 
 ---
 
@@ -44,7 +50,7 @@
 >
 > **Ainda não existe uma página oficial de instalação na Play Store.** O link será publicado aqui somente quando a versão for disponibilizada na loja. O lançamento depende de testes, requisitos da plataforma e aprovação.
 
-Enquanto isso, a versão pública atual é o **Somaí 2.0.10**, disponível em [Releases](https://github.com/DennyXimenes/somai-atualizacoes/releases/tag/v2.0.10).
+Enquanto isso, a versão pública atual é o **Somaí 2.0.11**, disponível em [Releases](https://github.com/DennyXimenes/somai-atualizacoes/releases/tag/v2.0.11).
 
 ## Sobre o Somaí
 
@@ -71,12 +77,16 @@ As imagens desta seção vêm **do aplicativo Somaí em execução**, não de te
 
 <!-- SOMAI_REAL_SCREENSHOTS_START -->
 <div align="center">
-  <a href="docs/capturas/somai-inicio.png"><img src="docs/capturas/somai-inicio.png" alt="Captura real da página inicial do Somaí" width="235"></a>
-  <a href="docs/capturas/somai-menu-mais.png"><img src="docs/capturas/somai-menu-mais.png" alt="Captura real do menu Mais do Somaí" width="235"></a>
-  <a href="docs/capturas/somai-inicio-recursos.png"><img src="docs/capturas/somai-inicio-recursos.png" alt="Captura real da área de recursos do Somaí" width="235"></a>
+  <a href="docs/capturas/somai-inicio.png"><img src="docs/capturas/somai-inicio.png" alt="Tela inicial no Somaí 2.0.11" width="235"></a>
+  <a href="docs/capturas/somai-menu-mais.png"><img src="docs/capturas/somai-menu-mais.png" alt="Menu Mais no Somaí 2.0.11" width="235"></a>
+  <a href="docs/capturas/somai-inicio-recursos.png"><img src="docs/capturas/somai-inicio-recursos.png" alt="Minhas listas no Somaí 2.0.11" width="235"></a>
+  <br>
+  <a href="docs/capturas/somai-adicionar.png"><img src="docs/capturas/somai-adicionar.png" alt="Adicionar produto no Somaí 2.0.11" width="235"></a>
+  <a href="docs/capturas/somai-historico.png"><img src="docs/capturas/somai-historico.png" alt="Histórico de compras no Somaí 2.0.11" width="235"></a>
+  <a href="docs/capturas/somai-desktop.png"><img src="docs/capturas/somai-desktop.png" alt="Somaí Desktop no Somaí 2.0.11" width="235"></a>
 </div>
 
-<p align="center"><sub>Capturas reais feitas a partir do APK público Somaí 1.9.7, em um emulador Android limpo. Clique nas imagens para ampliar.</sub></p>
+<p align="center"><sub>Capturas reais do APK oficial Somaí 2.0.11 (código 68) em um emulador Android limpo. Clique para ampliar.</sub></p>
 <!-- SOMAI_REAL_SCREENSHOTS_END -->
 
 ## Como instalar
