@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://somaioficial.netlify.app/sitemap.xml
+
+
