@@ -1,123 +1,38 @@
-<div align="center">
+# Somi Desktop para Windows
 
-# Somaí
-### Sua compra sob controle.
+O Somi passeia pela tela e traz recados, fotos e GIFs. Também abre pastas e sites e consulta as compras que você sincronizou com o Somaí Desktop.
 
-**Um jeito mais simples de acompanhar os produtos, conferir preços e organizar as compras no Android.**
+**Versão 2.0 para Windows 10 e 11 de 64 bits com .NET Framework 4.8**
 
-[Conhecer o aplicativo](#sobre-o-somaí) · [Capturas reais](#capturas-reais-do-aplicativo) · [Baixar Somaí 2.0.11](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.11/Somai-2.0.11.apk) · [Baixar para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip)
+[Baixar o utilitário oficial para obter o ZIP do Somi](https://raw.githubusercontent.com/DennyXimenes/somai-atualizacoes/somi-desktop/Baixar-Somi.exe)
 
-**Android • Português do Brasil • Sem anúncios • Sem cadastro**
+1. Abra o utilitário e escolha onde salvar o ZIP. Ele reúne as partes e confere a assinatura do programa.
+2. Feche o Somi 1.0, se estiver aberto. Extraia o ZIP completo para uma pasta sua e execute Somi.exe. Não é necessário executar como administrador.
+3. Abra **Assistente** ou pressione **Ctrl + Alt + Espaço**. Experimente digitar “abrir Documentos” ou ativar o microfone e dizer “Somi, abra o YouTube”.
+4. Em **Atalhos**, selecione uma pasta e dê a ela um nome como “Projetos”. Depois, diga “Somi, abra Projetos”.
 
-</div>
+O aplicativo de compras Somaí Desktop é separado. Na aba **Somaí PC**, você pode abrir o aplicativo e autorizar consultas de leitura aos registros locais da versão 2.0.12. Experimente “Somi, última compra”. O valor aparece em um cartão na tela.
 
----
+## Próximas versões
 
-## Versão atual — Somaí 2.0.11
+A partir do Somi 2.0, acesse **Assistente → Atualizações**. O programa consulta a versão no GitHub ao iniciar e a cada seis horas, se a verificação automática estiver ativa. Você confirma o download e a troca. O programa confere a assinatura, preserva suas preferências e guarda uma cópia do executável anterior.
 
-**Versão:** 2.0.11  
-**Código:** 68  
-**Distribuição:** APK oficial pelo GitHub
+O botão verde de código do GitHub gera uma cópia do repositório. Para usar o aplicativo, baixe pelo link acima. Os arquivos numerados em versoes são partes do pacote lidas pelo atualizador.
 
-[**Baixar Somaí 2.0.11**](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.11/Somai-2.0.11.apk) · [Ver release](https://github.com/DennyXimenes/somai-atualizacoes/releases/tag/v2.0.11)
+## Privacidade
 
-### Novidades da 2.0.11
+O microfone começa desligado. O reconhecimento de fala em português roda localmente e pode continuar com o painel minimizado enquanto estiver ligado. As consultas ao Somaí dependem da sua autorização. Áudio, atalhos e compras ficam no seu computador. As verificações de atualização se conectam ao GitHub. Abrir um site usa o navegador padrão.
 
-- A câmera do cupom fiscal ganhou mais espaço e controles menores. A leitura automática continua disponível.
-- O QR Code ilustrativo do Somaí Desktop ficou mais nítido.
-- O app verifica a assinatura oficial ao abrir e antes de instalar atualizações.
+A assinatura interna das atualizações é independente de um certificado Authenticode. Os executáveis desta versão não têm certificado Authenticode. O programa está em fase de testes. Voz, microfone e sobreposição podem variar conforme o Windows e o equipamento.
 
-### Novidades da 2.0.10
+## Integridade
 
-- Confira diferenças entre carrinho e cupom fiscal, inclusive por produto quando a consulta fornece os itens.
-- Acompanhe o progresso e marque os produtos da lista em destaque.
-- Consulte o último backup no celular e conecte outro PC por QR Code.
+SHA-256 do utilitário Baixar-Somi.exe
 
-### Novidades da 2.0.9
+`b7811605a26e6baf0e41224560fea8245d70f7893ce5e8ee77e738116dd4d02a`
 
-- Os menus do carrinho, as confirmações e os avisos acompanham os temas claro e escuro. O limite da compra fica abaixo do total.
-- O Somaí Desktop guarda no computador as compras finalizadas, os cupons fiscais e as fotos de etiquetas recebidos do celular. O histórico permite abrir cada cópia e consultar seu conteúdo.
+SHA-256 do ZIP 2.0
 
-### Somaí Desktop 2.0.10 para Windows de 64 bits
+`615302eabda189919337ce9ef0cb78b30ee138fe2b9933d41f9170dbe09e30fb`
 
-[Baixe o instalador para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.11/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
-
----
-
-## Em breve na Google Play
-
-> **Lançamento oficial planejado.** O Somaí está em desenvolvimento e preparação para uma futura publicação na **Google Play Store**.
->
-> **Ainda não existe uma página oficial de instalação na Play Store.** O link será publicado aqui somente quando a versão for disponibilizada na loja. O lançamento depende de testes, requisitos da plataforma e aprovação.
-
-Enquanto isso, a versão pública atual é o **Somaí 2.0.11**, disponível em [Releases](https://github.com/DennyXimenes/somai-atualizacoes/releases/tag/v2.0.11).
-
-## Sobre o Somaí
-
-O **Somaí** foi criado para ajudar na hora das compras: você adiciona produtos, acompanha o total do carrinho, define limites e consulta o histórico, sem perder tempo com contas manuais.
-
-A proposta é concentrar recursos úteis em uma interface clara, com funções importantes disponíveis no próprio celular.
-
-### Funcionalidades
-
-| Compras e economia | Leitura e organização |
-| --- | --- |
-| Total do carrinho atualizado conforme os itens | Scanner de códigos de barras |
-| Orçamento com avisos de limite | Leitura de etiquetas pela câmera |
-| Descontos e promoções por quantidade | Leitura de QR Code de cupom fiscal |
-| Comparação de embalagens por quantidade | Atalhos NFC em aparelhos compatíveis |
-| Histórico das compras e dos preços registrados | Cadastro local de produtos e favoritos |
-| Backup local e exportação de histórico | Integração opcional com Somaí Desktop |
-
-*Alguns recursos variam conforme a versão instalada, permissões concedidas e compatibilidade do dispositivo. O preço atual de uma loja geralmente não é fornecido pelo código de barras e deve ser conferido.*
-
-## Capturas reais do aplicativo
-
-As imagens desta seção vêm **do aplicativo Somaí em execução**, não de telas conceituais nem de ilustrações. A versão capturada será identificada junto das imagens.
-
-<!-- SOMAI_REAL_SCREENSHOTS_START -->
-<div align="center">
-  <a href="docs/capturas/somai-inicio.png"><img src="docs/capturas/somai-inicio.png" alt="Tela inicial no Somaí 2.0.11" width="235"></a>
-  <a href="docs/capturas/somai-menu-mais.png"><img src="docs/capturas/somai-menu-mais.png" alt="Menu Mais no Somaí 2.0.11" width="235"></a>
-  <a href="docs/capturas/somai-inicio-recursos.png"><img src="docs/capturas/somai-inicio-recursos.png" alt="Minhas listas no Somaí 2.0.11" width="235"></a>
-  <br>
-  <a href="docs/capturas/somai-adicionar.png"><img src="docs/capturas/somai-adicionar.png" alt="Adicionar produto no Somaí 2.0.11" width="235"></a>
-  <a href="docs/capturas/somai-historico.png"><img src="docs/capturas/somai-historico.png" alt="Histórico de compras no Somaí 2.0.11" width="235"></a>
-  <a href="docs/capturas/somai-desktop.png"><img src="docs/capturas/somai-desktop.png" alt="Somaí Desktop no Somaí 2.0.11" width="235"></a>
-</div>
-
-<p align="center"><sub>Capturas reais do APK oficial Somaí 2.0.11 (código 68) em um emulador Android limpo. Clique para ampliar.</sub></p>
-<!-- SOMAI_REAL_SCREENSHOTS_END -->
-
-## Como instalar
-
-1. Abra a página de [versões publicadas (Releases)](https://github.com/DennyXimenes/somai-atualizacoes/releases).
-2. Escolha a versão desejada e baixe o arquivo **.apk**.
-3. No Android, confirme a instalação pelo instalador do sistema, quando solicitado.
-4. Ao atualizar uma instalação existente, mantenha a mesma assinatura para preservar os dados do aplicativo.
-
-**A versão disponível no GitHub não significa que o aplicativo já foi publicado na Google Play.**
-
-## Atualizações do Somaí
-
-Este repositório também contém a infraestrutura pública de distribuição:
-
-- `update.json` — manifesto consultado pelo aplicativo para verificar novas versões;
-- `.github/workflows/somai-atualizacoes.yml` — automação de publicação do manifesto;
-- [Releases](https://github.com/DennyXimenes/somai-atualizacoes/releases) — arquivos APK publicados.
-
-O código-fonte completo e as **chaves de assinatura** são mantidos separadamente, em armazenamento privado. Nenhuma chave, senha ou arquivo de assinatura deve ser enviado a este repositório.
-
-## Privacidade e uso responsável
-
-O Somaí foi concebido para funcionar sem cadastro e sem anúncios. Listas, fotos e registros locais ficam no dispositivo, salvo quando o próprio usuário usa uma função de compartilhamento, sincronização ou consulta externa. Algumas funções online, como a consulta a serviços fiscais e a verificação de atualizações, exigem internet.
-
-## Projeto
-
-**Somaí** — aplicativo Android desenvolvido por **Denny Ximenes**.
-
-> Acompanhe por aqui as novidades do desenvolvimento e o futuro anúncio da versão oficial na Google Play.
-
----
-
-<div align="center"><sub>© Somaí • Informações do aplicativo e distribuição Android</sub></div>
+O pacote inclui os avisos de licença do Vosk, do modelo de português e das bibliotecas de execução. O Desktop Goose original não é redistribuído.
