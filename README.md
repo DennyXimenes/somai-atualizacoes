@@ -2,9 +2,15 @@
 
 O Somi passeia pela tela e traz recados, fotos e GIFs. Também abre pastas e sites e consulta as compras que você sincronizou com o Somaí Desktop.
 
-**Versão 2.0.1 para Windows 10 e 11 de 64 bits com .NET Framework 4.8**
+**Versão 2.1.0 para Windows 10 e 11 de 64 bits com .NET Framework 4.8**
  
-A versão 2.0.1 corrige a abertura no .NET Framework 4.8. Se a 2.0 fechar sem exibir o painel, baixe novamente e extraia o ZIP em uma pasta nova.
+Criado por **Denny Ximenes**.
+
+No Somi 2.1.0, o personagem caminha até o atalho do Assistente e toca nele para abrir o que você pediu. Quando você fecha um cartão pelo X, o Somi cruza os braços e faz bico. Também pode reagir a janelas novas e abas identificadas pela acessibilidade do Windows. O suporte varia por navegador.
+
+Em **Assistente → Brincadeiras**, você pode permitir que o Somi leve o ponteiro até a Lixeira visível ou para o outro lado da tela. A opção começa desligada. Mexa o mouse ou pressione Esc para interromper. A brincadeira só move o ponteiro, sem clicar ou excluir arquivos.
+
+Se você usa a versão 2.0.1, abra **Assistente → Atualizações → Verificar agora**.
 
 [Baixar o utilitário oficial para obter o ZIP do Somi](https://raw.githubusercontent.com/DennyXimenes/somai-atualizacoes/somi-desktop/Baixar-Somi.exe)
 
@@ -33,8 +39,8 @@ SHA-256 do utilitário Baixar-Somi.exe
 
 `51be01abfb70ad0b2be49622560de8e91ab89d236f1f80e41110cfb917f95972`
 
-SHA-256 do ZIP 2.0.1
+SHA-256 do ZIP 2.1.0
 
-`21206e099f39deef96181b29c28594696f1a38fd696efcd77d0ec56a85e02458`
+`b93c99db523747e8c899894d8f04821c65801eecd07c7731bbabf8b4610a33e0`
 
-O pacote inclui os avisos de licença do Vosk, do modelo de português e das bibliotecas de execução. O Desktop Goose original não é redistribuído.
+O pacote inclui os avisos de licença do Vosk, do modelo de português e das bibliotecas de execução.
