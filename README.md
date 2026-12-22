@@ -40,7 +40,7 @@
 
 ### Somaí Desktop 2.0.10 para Windows de 64 bits
 
-[Baixe o instalador para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.11/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
+[Baixe o instalador para Windows](https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-Desktop-Windows-x64.zip), extraia o ZIP e execute `Instalar-Somai-Desktop.exe`. No computador, clique em **Conectar celular → Conectar por QR Code**. Com os dois aparelhos na mesma rede Wi-Fi, abra **Somaí Desktop → Conectar com QR Code do PC** no Android e escaneie o código. Toque em **Sincronizar agora** no celular para enviar a primeira cópia.
 
 ---
 
