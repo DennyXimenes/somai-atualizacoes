@@ -52,7 +52,7 @@ jobs:
 
           description = re.sub(r"[*_`]", "", release.get("body") or "")
           code_match = re.search(
-              r"(?im)^\s*(?:versioncode|c[oó]digo(?: da vers[aã]o)?)\s*:\s*(\d+)\s*$",
+              r"(?im)^\s*(?:(?:versioncode|c[oó]digo(?: da vers[aã]o)?)\s*:\s*|android[ \t]*·[ \t]*c[oó]digo[ \t]+)(\d+)\s*$",
               description,
           )
           if not code_match:
