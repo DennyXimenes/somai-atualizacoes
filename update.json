@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "applicationId": "br.com.denny.somai",
   "enabled": true,
-  "latestVersionCode": 60,
-  "latestVersionName": "2.0.10",
-  "apkUrl": "https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.10/Somai-2.0.10.apk",
-  "apkSha256": "915075ec209a693c5f3ce4cc1874651b626bc183b779dcb154cdefb538b1af23",
-  "releaseNotes": "Confira o total do carrinho com o valor pago no cupom. Quando a consulta fiscal traz os itens, veja as diferenças por produto.; Em Minhas listas, acompanhe o progresso e marque produtos da lista em destaque.; No Somaí Desktop, conecte o PC pelo QR Code, sincronize e consulte o último backup.",
-  "publishedAt": "2026-11-29T00:47:44Z"
+  "latestVersionCode": 68,
+  "latestVersionName": "2.0.11",
+  "apkUrl": "https://github.com/DennyXimenes/somai-atualizacoes/releases/download/v2.0.11/Somai-2.0.11.apk",
+  "apkSha256": "b4cf9379a1a0c1b3260a5987a2b6936f710d578e34e63eb4d058601690be4792",
+  "releaseNotes": "A câmera do cupom ganhou mais espaço, uma moldura mais limpa e controles menores. A leitura automática continua. O desenho do computador foi mantido; apenas o QR ilustrativo dentro do monitor ficou mais nítido. O APK verifica a assinatura oficial ao abrir e antes de aceitar atualizações.",
+  "publishedAt": "2026-12-11T15:01:17Z"
 }
